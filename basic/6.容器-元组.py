@@ -19,6 +19,9 @@ print(id(tuple1), tuple1) # 2959790466816 (1, 2, 3)
 tuple1 = tuple1 + (4,5)   # 2959790600448 (1, 2, 3, 4, 5)
 print(id(tuple1), tuple1) # id变了,说明元组是不可变
 
+tuple2 = tuple1[0:2]
+print("tuple2: ",tuple2)
+
 tuple1 = (100, 200, 300, [1, 2, 3]) # 如果元组中的元素是可变数据类型,其嵌套项(比如list)可以改变
 print(id(tuple1))
 tuple1[3].append(4)
