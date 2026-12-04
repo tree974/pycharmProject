@@ -1,6 +1,9 @@
 # f = open("../static/file.txt", "w", encoding="utf-8")
 # f.write("你好hello world")
 # f.write("你好\n python")
+# list1 = ["1","2","3"]
+# f.writelines("hello world")
+# f.writelines(list1)
 # f.close()
 
 
@@ -12,17 +15,17 @@ f = open("../static/file.txt", "rt", encoding="utf-8")
 # list1 = f.readlines() # 读取所有内容,将每一行放入到列表中
 # print(list1)
 
-"""
+
 print(f.read(5))
 f.seek(0) # 移动偏移量并返回新的位置.seek是按字节,所以当参数>0时,在读取的时候要统一为字节(即rb模式)
 print(f.read(1))
 print(f.tell()) # 也是字节为单位,返回的当前光标所在的字节位置
-"""
+
 
 # f.truncate(3) # 从开头截断文件为3个字符.只能在w模式下执行
-print(f.readable()) # True,是否可读
-print(f.writable()) # False,是否可写
-print(f.seekable()) # True,是否支持随机访问
+# print(f.readable()) # True,是否可读
+# print(f.writable()) # False,是否可写
+# print(f.seekable()) # True,是否支持随机访问
 
 import os
 # os.rename("../static/1.txt", "../static/2.txt")
